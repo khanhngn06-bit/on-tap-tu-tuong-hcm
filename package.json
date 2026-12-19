@@ -1,0 +1,16 @@
+{
+  "name": "on-tap-tu-tuong-hcm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ứng dụng web ôn tập lý thuyết và trắc nghiệm môn Tư tưởng Hồ Chí Minh (6 chương - Giáo trình Bộ GD&ĐT 2021)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/tailwind.css --watch",
+    "validate": "node ./scripts/validate-data.js",
+    "build:standalone": "npm run build:css && node ./scripts/build-standalone.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
